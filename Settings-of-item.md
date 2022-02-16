@@ -20,5 +20,5 @@ Enter the following command to apply it to all items in the shop.
 ***
 
 ### Related commands
-`/ds shop <shop name> edit <item> <value> <median> <stock>`
+`/ds shop <shop name> edit <item> <value> <median> <stock>`  
 `/ds shop <shop name> editall <stock|median|value|valueMin|valueMax> <=|+|-|*|/> <amount>`
