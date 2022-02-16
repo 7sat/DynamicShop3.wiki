@@ -10,3 +10,6 @@
 Sign must be placed on wall.  
 Shop name is case sensitive.  
 Item name is case insensitive.  
+
+***
+Non-admin users cannot use SignShop installed inside the server spawn protected area.
