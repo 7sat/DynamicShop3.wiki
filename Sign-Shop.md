@@ -12,4 +12,4 @@ Shop name is case sensitive.
 Item name is case insensitive.  
 
 ***
-Non-admin users cannot use SignShop installed inside the server spawn protected area.
+Non-admin users cannot use sign installed inside the server spawn protected area.
