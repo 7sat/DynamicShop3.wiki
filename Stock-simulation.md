@@ -23,3 +23,8 @@ This is not affected by fast time passing due to sleep plugin, etc.
 ![image](https://user-images.githubusercontent.com/49030779/154349172-b2bd6794-3743-4516-b7a1-a4c60798fb56.png)  
 You can try the settings without affecting the items in the shop.  
   
+
+***
+### Related commands
+`/ds shop <shop name> fluctuation <interval> <strength>`  
+`/ds shop <shop name> stockstabilizing <interval> <strength>`
