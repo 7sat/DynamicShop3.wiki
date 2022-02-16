@@ -20,7 +20,9 @@ Enter the following command to apply it to all items in the shop.
 ***
 
 ### Buy Only, Sell Only
-![image](https://user-images.githubusercontent.com/49030779/154339583-b26d17b6-1dd7-440d-bc0f-ee9634645231.png)
+![image](https://user-images.githubusercontent.com/49030779/154339583-b26d17b6-1dd7-440d-bc0f-ee9634645231.png)  
+![image](https://user-images.githubusercontent.com/49030779/154339801-0c793a1f-2d76-41c2-abf7-07ada5912b07.png)
+
 
 ***
 
