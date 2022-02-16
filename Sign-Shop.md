@@ -6,3 +6,7 @@
 ![image](https://user-images.githubusercontent.com/49030779/154342905-999184e4-4e46-4096-993f-42d9df61b537.png)  
 
 
+***
+Sign must be placed on wall.
+Shop name is case sensitive.
+Item name is case insensitive.
