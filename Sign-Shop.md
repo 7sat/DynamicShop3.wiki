@@ -12,4 +12,5 @@ Shop name is case sensitive.
 Item name is case insensitive.  
 
 ***
-Non-admin users cannot use sign installed inside the server spawn protected area.
+Non-admin users cannot use sign installed inside the server spawn protected area.   
+Reduce the 'spawn-protection' value in the 'server.properties' file, or install the sign away from the spawn point.
