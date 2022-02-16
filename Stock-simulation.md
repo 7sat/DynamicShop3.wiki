@@ -15,5 +15,5 @@ Strength value means n% of the gap with median.
 If 'Shop.UseLegacyStockStabilization' is set to true in the Config.yml, it will changes by n% of the median value.
 ***
 ### Interval
-'Interval 1' means 1 hour in Minecraft. This is equivalent to 50 seconds in real time.  
+'Interval 1' means 1 Minecraft hour. This is equivalent to 50 seconds in real time.  
 This is not affected by fast time passing due to sleep plugin, etc.  
