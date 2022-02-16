@@ -1,0 +1,10 @@
+![image](https://user-images.githubusercontent.com/49030779/154338023-9eb0d377-dcb8-4f61-b149-38a1f02bbfd0.png)
+
+
+### Price calculation formula
+The price of an item is determined by the formula:  
+> Price = (Median * Value) / Stock  
+
+The larger the median, the slower the price changes.  
+Click the button at the bottom center to automatically set the value, stock, and median.  
+This value is determined based on the 'Shop.NumberOfPlayer' value in the config.yml file and data in the Worth.yml file.
