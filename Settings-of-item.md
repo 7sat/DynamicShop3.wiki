@@ -19,6 +19,11 @@ Enter the following command to apply it to all items in the shop.
 
 ***
 
+### Buy Only, Sell Only
+![image](https://user-images.githubusercontent.com/49030779/154339583-b26d17b6-1dd7-440d-bc0f-ee9634645231.png)
+
+***
+
 ### Related commands
 `/ds shop <shop name> edit <item> <value> <median> <stock>`  
 `/ds shop <shop name> editall <stock|median|value|valueMin|valueMax> <=|+|-|*|/> <amount>`
