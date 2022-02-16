@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/49030779/154345615-31a949a9-a8fb-4b99-9c95-71097b6a782a.png)
+![image](https://user-images.githubusercontent.com/49030779/154345615-31a949a9-a8fb-4b99-9c95-71097b6a782a.png)  
 If desired, you can activate the options related to inventory simulation.  
 
 ***
