@@ -7,6 +7,6 @@
 
 
 ***
-Sign must be placed on wall.
-Shop name is case sensitive.
-Item name is case insensitive.
+Sign must be placed on wall.  
+Shop name is case sensitive.  
+Item name is case insensitive.  
