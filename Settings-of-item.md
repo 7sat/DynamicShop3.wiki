@@ -12,3 +12,13 @@ The larger the median, the slower the price changes.
 ### Auto setup
 Click the button at the bottom center to automatically set the value, stock, and median.  
 This value is determined based on the 'Shop.NumberOfPlayer' value in the config.yml file and data in the Worth.yml file.
+
+Enter the following command to apply it to all items in the shop.  
+`/ds shop <shop name> setToRecAll`
+
+
+***
+
+### Related commands
+`/ds shop <shop name> edit <item> <value> <median> <stock>`
+`/ds shop <shop name> editall <stock|median|value|valueMin|valueMax> <=|+|-|*|/> <amount>`
