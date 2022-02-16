@@ -1,5 +1,3 @@
-# First setup
-
 ### 1. Create shop
 
 `/ds createshop <shopName>`
