@@ -2,6 +2,9 @@
 
 If you enable the Local shop flag, the store will have coordinates. (It is initially set based on your location.)  
 Players can use the shop only when they are within the coordinate range.  
+Admin users are not affected by this setting.  
+
+  
 You can modify the area of your store using the following command:  
 `/ds shop <shop name> position <pos1|pos2|clear>`  
 
