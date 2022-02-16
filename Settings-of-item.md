@@ -25,6 +25,23 @@ Enter the following command to apply it to all items in the shop.
 
 
 ***
+### Set an arbitrary selling price
+If you specify a separate sales value, the item will override the sales tax setting.  
+![image](https://user-images.githubusercontent.com/49030779/154340059-3ef8c3ef-6afb-42c3-84cd-a9c0fe2947d3.png)  
+
+***
+
+### Set the price to not change
+If the median value is set to -1, the item's price is always fixed regardless of the stock.  
+![image](https://user-images.githubusercontent.com/49030779/154340427-f480236b-7a61-45c3-b309-b8243519477b.png)  
+
+***
+### Set stock to infinite
+![image](https://user-images.githubusercontent.com/49030779/154340783-a028f51e-3b73-4646-9aaf-e50795f83aaf.png)  
+
+
+***
+
 
 ### Related commands
 `/ds shop <shop name> edit <item> <value> <median> <stock>`  
