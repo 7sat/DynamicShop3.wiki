@@ -1,4 +1,5 @@
 ### By item palette
+![items](https://user-images.githubusercontent.com/49030779/154351144-3d00366e-958e-4ea3-81ca-070bc86c96fc.gif)  
 You can add new items by clicking on an empty slot in the shop.  
 
 ***
