@@ -3,6 +3,9 @@ If you wish, you can log the store's transactions into a file log.
 In the free version, logs for all stores are recorded in one yml file.  
 In the premium version, logs are recorded in individual csv files for each store.  
 
+In order to minimize the impact on server performance, the csv file is saved periodically instead of for every transaction.  
+If the csv file is opened in another program, it may fail to save the record. Unsaved records are maintained inside the plug-in until the server is shut down.  
+
 ***
 
 ### Log Viewer (Premium Only)
