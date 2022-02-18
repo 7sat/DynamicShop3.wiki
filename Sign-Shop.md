@@ -17,5 +17,5 @@ Reduce the 'spawn-protection' value in the 'server.properties' file, or install 
 
 ***
 The presence of a sign does not mean that the store is only accessible by sign. Turn on the 'Sign shop' flag if you wish.  
-Check the related flags on the shop settings screen.  
+Check the related flags on the [Shop Settings](https://github.com/7sat/DShop3/wiki/06.-Shop-Settings) screen.  
 ![image](https://user-images.githubusercontent.com/49030779/154343647-d2046a48-d62e-455a-9b5e-dc9a83407626.png)
