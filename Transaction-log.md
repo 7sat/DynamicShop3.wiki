@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/49030779/154705285-da7bc031-77d3-41ba-b7be-433a43ed1eb8.png)
+![image](https://user-images.githubusercontent.com/49030779/154705285-da7bc031-77d3-41ba-b7be-433a43ed1eb8.png)  
 If you wish, you can log the store's transactions into a file log.  
 In the free version, logs for all stores are recorded in one yml file.  
 In the premium version, logs are recorded in individual csv files for each store.  
