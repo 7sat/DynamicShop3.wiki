@@ -10,7 +10,7 @@ Search results for 'wool' :
 
 ***
 
-### Find similar items
+### Find similar items (Premium only)
 This is a premium-only feature.  
 Shift right-click on an item to find similar items.  
 ![화면 캡처 2022-02-18 195000](https://user-images.githubusercontent.com/49030779/154669299-b207a2bc-565a-4667-82bb-715ae764c8ea.png)  
