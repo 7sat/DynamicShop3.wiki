@@ -20,6 +20,7 @@ This is a premium-only feature.
 ***
 ### Add multiple items
 Some are only available in the premium version.  
+Shift right-click on an item to find similar items.  
 ![image](https://user-images.githubusercontent.com/49030779/154670664-a2cc8408-ed36-403d-8ae5-2515767fdb22.png)   
 ![image](https://user-images.githubusercontent.com/49030779/154670845-3f4ad2fa-6c5c-49e6-a96b-82064db4263e.png)  
 
