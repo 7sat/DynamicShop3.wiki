@@ -8,12 +8,12 @@
 ### 5. [Local shop](https://github.com/7sat/DShop3/wiki/Local-Shop)  
 ### 6. Delivery charge  
 
-### 7. Stock fluctuation  
-### 8. Flag: Show value change  
-### 9. Flag: Hide stock  
-### 10. Flag: Hide pricing type  
-### 11. Flag: Hide shop balance  
-### 12: Stock stabilization  
+### 7. [Stock fluctuation](https://github.com/7sat/DShop3/wiki/Stock-simulation)  
+### 8. Show value change  
+### 9. Hide stock  
+### 10. Hide pricing type  
+### 11. Hide shop balance  
+### 12: [Stock stabilization](https://github.com/7sat/DShop3/wiki/Stock-simulation)  
 ### 13: Close  
 ### 14: Log  
 ### 15: Delete Log  
