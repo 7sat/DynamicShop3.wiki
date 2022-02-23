@@ -3,7 +3,7 @@
 Allows you to trade even if you don't visit a store with the Local Shop flag in person.
 
 
-![image](https://user-images.githubusercontent.com/49030779/154723323-18684d19-8aa7-463f-a4f3-3b010dafc22f.png)  
+![image](https://user-images.githubusercontent.com/49030779/155331059-2fe271c6-8682-4192-84d8-c40a56000985.png)  
 You can modify the scale of the delivery fee in config.yml.  
 
 ![image](https://user-images.githubusercontent.com/49030779/154723544-66237670-9a68-4004-97d1-e968eed557ca.png)  
