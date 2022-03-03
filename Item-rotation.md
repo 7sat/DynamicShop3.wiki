@@ -19,7 +19,8 @@ The {store name}_{number}.yml files record the list of items handled in each rot
 If you want to edit directly with Notepad, don't add items that weren't originally there. Since the corresponding data is not created in SharedData.yml, it will not work properly.  
 
 
-In SharedData.yml, information of all items handled by this store is recorded. Multiple rotation files can have the same item. In this case, the item's value, inventory, median, etc. are maintained. It is recommended not to edit this file directly with Notepad.  
+In SharedData.yml, information of all items handled by this store is recorded. This will also be updated automatically when the rotation is switched.  
+Multiple rotation files can have the same item. In this case, the item's value, inventory, median, etc. are maintained. It is recommended not to edit this file directly with Notepad.  
 
 
 Stock Stabilization and Fluctuation do not affect items that are not currently in the rotation.  
