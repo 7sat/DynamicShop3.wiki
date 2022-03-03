@@ -15,11 +15,11 @@ Rotations currently in effect are highlighted in green. When the specified time 
 When the rotation function is activated, the necessary files are automatically created.  
 
 
-The {store name}_{number}.yml files record the list of items handled in each rotation (Only 1 to 7 are recognized by the plug-in). When a rotation is switched (either manually or automatically), the rotation file is updated based on the data in the store yml file.  
+The {store name}_{number}.yml files record the list of items handled in each rotation (Only 1 to 7 are recognized by the plug-in). When a rotation is switched (either manually or automatically), the rotation file is updated based on the data in the store yml file. 
 If you want to edit directly with Notepad, don't add items that weren't originally there. Since the corresponding data is not created in SharedData.yml, it will not work properly.  
 
 
-In SharedData.yml, information of all items handled by this store is recorded. This will also be updated automatically when the rotation is switched.  
+In SharedData.yml, information of all items handled by this store is recorded. This will also be updated automatically when the rotation is switched. 
 Multiple rotation files can have the same item. In this case, the item's value, inventory, median, etc. are maintained. It is recommended not to edit this file directly with Notepad.  
 
 
