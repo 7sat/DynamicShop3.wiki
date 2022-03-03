@@ -4,3 +4,7 @@ You can set the store's trade items to change periodically.
 This feature is only available in the premium version.  
 
 ***
+
+![image](https://user-images.githubusercontent.com/49030779/156596499-e4807245-8e87-4d6e-aee2-76d4665848c1.png)  
+Rotations currently in effect are highlighted in green. When the specified time elapses, the next rotation file is automatically applied.   
+(progress from left to right)  
