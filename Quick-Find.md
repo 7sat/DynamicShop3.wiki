@@ -8,3 +8,4 @@ LMB: Buy / RMB: Sell
 
 ***
 ![image](https://user-images.githubusercontent.com/49030779/155332846-7d835b55-3a6e-41c0-b13a-a4f07a76c584.png)  
+If you click an item in your inventory while the shop UI is displayed, you will be taken to the page where the item is located.  
