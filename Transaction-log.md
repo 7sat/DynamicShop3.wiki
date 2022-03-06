@@ -11,7 +11,7 @@ If the csv file is opened in another program, it may fail to save the record. Un
 
 ### Log Viewer (Premium Only)
 
-![image](https://user-images.githubusercontent.com/49030779/154705523-f19d1076-0f31-43ce-a0cb-f20d5422ed06.png)  
+![image](https://user-images.githubusercontent.com/49030779/156924822-c68876a1-cc02-49f5-ab48-c3ff284bfba0.png)  
 This menu reads recent transaction history from a csv file and displays it visually.  
 The skin of the person who made the transaction, the type and quantity of the item traded, and whether it was sold or purchased are displayed.
 
