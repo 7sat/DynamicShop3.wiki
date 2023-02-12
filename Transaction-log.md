@@ -16,7 +16,9 @@ If the csv file is opened in another program, it may fail to save the record. Un
 
 ***
 
-![image](https://user-images.githubusercontent.com/49030779/218303447-49fe9597-7890-44fa-85ce-b6e9a33d2199.png)
+### Print to Console or Admin
+![image](https://user-images.githubusercontent.com/49030779/218303465-dcd1a347-5e82-4316-bead-6646eefeb08a.png)
+![image](https://user-images.githubusercontent.com/49030779/218303491-c32751fd-cda9-4e78-91c6-4699ffe2f0de.png)
 
 
 ***
