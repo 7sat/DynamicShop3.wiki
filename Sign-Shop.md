@@ -8,8 +8,8 @@
 
 ***
 Sign must be placed on wall.  
-Shop name is case sensitive.  
-Item name is case insensitive.  
+Store names and item names are case sensitive.  
+Use the '/ds iteminfo' command to get the correct name of the item.  
 
 ***
 Non-admin users cannot use sign installed inside the server spawn protected area.   
