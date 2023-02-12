@@ -14,8 +14,6 @@ If the csv file is opened in another program, it may fail to save the record. Un
 ![image](https://user-images.githubusercontent.com/49030779/218303099-a287030d-716e-41da-871b-afc7af8b1f4c.png)
 ![image](https://user-images.githubusercontent.com/49030779/218303104-4ae08dd7-1b56-42b5-b9fe-3cf57164f3ad.png)
 
-This menu reads recent transaction history from a csv file and displays it visually.  
-The skin of the person who made the transaction, the type and quantity of the item traded, and whether it was sold or purchased are displayed.
 
 ***
 ### Related commands
