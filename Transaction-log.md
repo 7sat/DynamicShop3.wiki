@@ -14,6 +14,10 @@ If the csv file is opened in another program, it may fail to save the record. Un
 ![image](https://user-images.githubusercontent.com/49030779/218303099-a287030d-716e-41da-871b-afc7af8b1f4c.png)
 ![image](https://user-images.githubusercontent.com/49030779/218303104-4ae08dd7-1b56-42b5-b9fe-3cf57164f3ad.png)
 
+***
+
+![image](https://user-images.githubusercontent.com/49030779/218303447-49fe9597-7890-44fa-85ce-b6e9a33d2199.png)
+
 
 ***
 ### Related commands
