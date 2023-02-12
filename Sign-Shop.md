@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/49030779/218315806-64519dfd-7b2e-4db2-bc4f-0fb00839bbb4.png)  
+![image](https://user-images.githubusercontent.com/49030779/218315806-64519dfd-7b2e-4db2-bc4f-0fb00839bbb4.png)
 ![image](https://user-images.githubusercontent.com/49030779/218315814-94909d2f-9126-4f81-a648-0d9d2f98f34f.png)  
 
 Sign must be placed on wall.  
