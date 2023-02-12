@@ -20,7 +20,7 @@ This is not affected by fast time passing due to sleep plugin, etc.
 
 ***
 ### Simulator (Premium Only)
-![image](https://user-images.githubusercontent.com/49030779/156609380-f395bb5d-9167-4ce8-b4c9-f2be3c9facda.png)  
+![image](https://user-images.githubusercontent.com/49030779/218303185-3f5a4b1f-08a9-45f9-86a1-21d340bf9b0e.png)
 You can try the settings without affecting the items in the shop.  
   
 
