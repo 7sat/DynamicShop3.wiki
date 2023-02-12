@@ -2,6 +2,11 @@ Sign must be placed on wall.
 Store names and item names are case sensitive.  
 Use the '/ds iteminfo' command to get the correct name of the item.  
 
+
+![image](https://user-images.githubusercontent.com/49030779/218315624-2d8dc2bd-967c-460a-b7f8-d6595fcda24f.png)  
+![image](https://user-images.githubusercontent.com/49030779/218315651-afce0701-3d82-46a2-971c-52b9e2210287.png)  
+
+
 ***
 Non-admin users cannot use sign installed inside the server spawn protected area.   
 Reduce the 'spawn-protection' value in the 'server.properties' file, or install the sign away from the spawn point.  
