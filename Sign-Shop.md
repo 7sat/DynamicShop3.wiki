@@ -4,7 +4,7 @@ Use the '/ds iteminfo' command to get the correct name of the item.
 
 
 ![image](https://user-images.githubusercontent.com/49030779/218315624-2d8dc2bd-967c-460a-b7f8-d6595fcda24f.png)  
-![image](https://user-images.githubusercontent.com/49030779/218315651-afce0701-3d82-46a2-971c-52b9e2210287.png)  
+![image](https://user-images.githubusercontent.com/49030779/218315679-68cbd25d-83db-4bec-9cca-98d6cce13ed7.png)  
 
 
 ***
