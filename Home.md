@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/49030779/154616407-2b4de62b-d174-41c6-89a5-1c53d94ee108.png)  
 
-Welcome to the DShop3 wiki!
+Welcome to the DynamicShop 3 wiki!
 
 
 
