@@ -2,3 +2,5 @@
 
 * [EN] https://durumi.gitbook.io/en-dynamicshop-3-wiki/  
 * [KR] https://durumi.gitbook.io/kr-dynamicshop-3-wiki/  
+
+If the wiki content doesn't seem to be updating, press Ctrl F5.
